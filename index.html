@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>David Halilović - Football CV</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1000px;
+            background: white;
+            display: flex;
+            flex-wrap: wrap; /* Ovo sprječava bježanje sa zaslona */
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            min-height: 100vh;
+        }
+
+        /* LIJEVA STRANA */
+        .sidebar {
+            flex: 1 1 300px; /* Fleksibilna širina, minimalno 300px */
+            background-color: #e0e0e0;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 5px solid white;
+            object-fit: cover;
+            margin-bottom: 20px;
+            background-color: #ccc;
+        }
+
+        /* DESNA STRANA */
+        .main-content {
+            flex: 2 1 400px; /* Uzima više prostora, minimalno 400px */
+            padding: 40px;
+        }
+
+        h1 {
+            text-transform: uppercase;
+            margin: 0 0 10px 0;
+            font-size: 32px;
+            color: #222;
+        }
+
+        .section-title {
+            background-color: #333;
+            color: white;
+            padding: 8px 15px;
+            display: inline-block;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            font-size: 14px;
+            font-weight: bold;
+            width: 100%;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+        }
+
+        .info-item b {
+            display: block;
+            text-transform: uppercase;
+            font-size: 11px;
+            color: #777;
+            margin-bottom: 3px;
+        }
+
+        .pitch-graphic {
+            width: 100%;
+            max-width: 250px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        .player-desc {
+            font-style: italic;
+            font-size: 14px;
+            line-height: 1.6;
+            margin-top: 20px;
+            padding: 15px;
+            background: rgba(255,255,255,0.6);
+            border-radius: 8px;
+        }
+
+        .category { margin-bottom: 15px; }
+        .category b { color: #2c3e50; font-size: 16px; }
+        .category p { margin: 5px 0; font-size: 14px; color: #444; }
+
+        .link {
+            color: #0056b3;
+            text-decoration: none;
+            font-weight: bold;
+            word-break: break-all;
+        }
+
+        .link:hover { text-decoration: underline; }
+
+        @media (max-width: 600px) {
+            .main-content { padding: 20px; }
+            h1 { font-size: 26px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="sidebar">
+        <img src=mojaslika.png alt="David Halilović" class="profile-img">
+        
+        <h3>David Halilović</h3>
+        <p>🇭🇷 Croatia | 📍 Zagreb</p>
+
+        <div class="section-title">POSITION</div>
+        <p><b>LW / RW (Winger)</b></p>
+
+        <div class="player-desc">
+            "Fast and agile winger who excels in 1v1 situations. A decisive player with great off-the-ball movement, high work rate, and a strong team-oriented mentality."
+        </div>
+    </div>
+
+    <div class="main-content">
+        <h1>David Halilović</h1>
+        
+        <div class="section-title">PLAYER'S INFO</div>
+        <div class="info-grid">
+            <div class="info-item"><b>Full Name</b> David Halilović</div>
+            <div class="info-item"><b>Strong Foot</b> Right</div>
+            <div class="info-item"><b>Date of Birth</b> Feb 15, 2008</div>
+            <div class="info-item"><b>Height / Weight</b> 165 cm / 60 kg</div>
+            <div class="info-item"><b>HNS Profile</b> <a href="https://semafor.hns.family/igraci/1186051/david-halilovic/" class="link" target="_blank">Click Here</a></div>
+            <div class="info-item"><b>Highlight Video</b> <a href="https://youtube.com/shorts/3N9bQY9X7d4?si=J8hhZcwx2zLwwGFR" class="link" target="_blank">Watch on YouTube</a></div>
+        </div>
+
+        <div class="section-title">ADDITIONAL INFO</div>
+        
+        <div class="category">
+            <b>Technical</b>
+            <p>Excellent ball control at speed, confident dribbler, accurate crossing and finishing.</p>
+        </div>
+        
+        <div class="category">
+            <b>Tactical</b>
+            <p>Understands wide positioning, makes intelligent runs, quick transition specialist.</p>
+        </div>
+
+        <div class="category">
+            <b>Physical</b>
+            <p>Explosive acceleration, high top speed, excellent agility and balance, unstopabble on a 1v1 scenario.</p>
+        </div>
+
+        <div class="category">
+            <b>Psycho/Social</b>
+            <p>Team leader, confidence booster, communicative and easily adaptable to new environments.</p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
